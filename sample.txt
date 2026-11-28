@@ -1,1 +1,3 @@
-my first line of Git
+Upadated my first line of Git
+Upadated my first line of Git
+Added my Second line of Git
